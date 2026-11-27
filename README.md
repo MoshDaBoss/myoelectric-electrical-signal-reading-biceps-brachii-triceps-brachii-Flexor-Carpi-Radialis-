@@ -1,4 +1,4 @@
-# Biceps, triceps, and flexor carpi radialis EMG reading
+# Biceps, triceps, and Flexor Carpi Radialis EMG reading
 
 This repository provides **hardware-independent biceps brachii, triceps
 brachii, and flexor carpi radialis (FCR) signal readers**.
